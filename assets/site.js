@@ -301,7 +301,7 @@
     document.addEventListener('click', function (e) { $$('details.langs[open]').forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute('open'); }); });
     // Solo en la portada inglesa (raíz), solo si nadie eligió idioma antes: lleva al idioma del navegador.
     var base = html.getAttribute('data-base') || '';
-    if (cur !== 'en' || location.pathname.replace(/\/+$/, '') !== base) return;
+    if (cur !== 'en' || location.pathname.replace(/\/+$/, '') !== base + '/capy-of-gods') return; // portada EN de Capy of Gods (la raíz es la del estudio)
     var saved = null; try { saved = localStorage.getItem('cog-lang'); } catch (e) {}
     if (saved) { if (saved !== 'en' && langs.indexOf(saved) >= 0) location.replace(base + '/' + saved + '/'); return; }
     var nav = (navigator.languages || [navigator.language || 'en']);
