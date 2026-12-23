@@ -1,0 +1,48 @@
+Capy of Gods 3D
+https://capyofgods.com/3d/
+
+CRÉDITOS Y LICENCIAS / CREDITS AND LICENSES
+
+Los dibujos y los sonidos salen de mi juego Capy of Gods, que usa packs de estos artistas. ¡Gracias!
+The sprites and sounds come from my game Capy of Gods, which uses packs by these artists. Thank you!
+
+  Admurin, Clembod, elesrech, Fellor, Papoy Core, rvros, Otsoga, Gabry Corti, KBPixelArt, GandalfHardcore,
+  Big Wander, Mattz Art, chierit, WilliamQM, CreativeKind, Penusbmic, Foozle, Baldur, pixel-boy, LuizMelo,
+  MonoPixelArt, PixLeroy, Ansimuz
+
+FUENTES / FONTS
+
+  Capy Pixel, basada en / based on Jersey 10
+  Copyright 2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-jersey)
+
+  Grenze Gotisch
+  Copyright 2020 The Grenze Gotisch Project Authors (https://github.com/Omnibus-Type/Grenze-Gotisch)
+
+  SIL Open Font License 1.1: https://openfontlicense.org
+
+MOTOR / ENGINE
+
+  Godot Engine: https://godotengine.org/license
+
+Copyright (c) 2014-present Godot Engine contributors (see AUTHORS.md).
+Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
